@@ -37,7 +37,7 @@
     "audit:fix": "npm audit fix"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "oracledb": "^26.0.0"
   },
   "devDependencies": {
